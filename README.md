@@ -17,10 +17,6 @@ Here are some ideas to get you started:
 
 
 Hi! I'm Pasquale and I like computer things!
-![Animated ASCII art](./assets/ascii-art.gif)
-
-<details>
-<summary>ASCII source</summary>
 
 ```text
 ░░░░░░░░░░░▄▀▄▀▀▀▀▄▀▄░░░░░░░░░░░░░░░░░░ 
@@ -34,5 +30,3 @@ Hi! I'm Pasquale and I like computer things!
 ░░░░░░░░░░░█░▄▀█░▄▀░░█░▄▀█░▄▀░░░░░░░░░░ 
 ░░░░░░░░░░░░▀░░░▀░░░░░▀░░░▀░░░░░░░░░░░░ 
 ```
-
-</details>
