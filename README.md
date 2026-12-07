@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 
 Hi! I'm Pasquale and I like computer things!
-
+```text
 ░░░░░░░░░░░░░░░░░░░░
 ░▄▀▄▀▀▀▀▄▀▄░░░░░░░░░
 ░█░░░░░░░░▀▄░░░░░░▄░
@@ -29,3 +29,4 @@ Hi! I'm Pasquale and I like computer things!
 ░█░░▄▄░░▄▄▄▄░░▄▄░░█░
 ░█░▄▀█░▄▀░░█░▄▀█░▄▀░
 ░░▀░░░▀░░░░░▀░░░▀░░░
+```
